@@ -88,8 +88,6 @@ Added functions to move the tone curve on the left or right side up/down while p
 # Cropping Honoring Orientation (Lr BUG)
 That was a beast and took me several days, but finally it works... more or less. I mean in most cases and on general terms it works indeed. Just sometimes the sliders do not get updated or moving them does not do anything. By changing the crop area with the mouse or moving a crop slider slightly will update them and then it works. Sometimes it just takes Lr a while to update.
 
-Well, and then I had to disable the corner crop functions (TopLeft, etc) as it was already a nightmare to fix the sides. But I do not think that anybody really used them anyways.
-
 # Fine-tune Adjustments (NEW)
 A new feature allows to adjust development parameters with much smaller increments. The function can be activated automatically or with a button.
 
