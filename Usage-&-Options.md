@@ -112,7 +112,8 @@ The new commands are in **Tone Curve** submenu:
 * Tone Curve Blacks Up-Down &nbsp; | &nbsp; Tone Curve Whites Up-Down (for dial knobs)
 
 # Cropping
-When fixing the bug that moving the crop borders did not honor the photo orientation (so e.g. Crop Left could move the top border) I had to remove the options for moving the corners (e.g. CropTopLeft). It was just too complicated.
+Cropping commands now honor the photo orientation, i.e. CropBottom always crops the bottom side of the photo, no matter its orientation.
+Cropping the sides (left, right, top, bottom) supports fine-tuning, the other functions (corners, movement, all) not (for now).
 
 # Fine-tune Adjustments
 _A MIDI slider has only 128 different values. If you want to set the exposure between -4 and 4 this results in increments of 0.06. Similar with e.g. Clarity from -100 to 100, which gives steps of 1.56 (so it is not possible to assign every possible value).<br />
