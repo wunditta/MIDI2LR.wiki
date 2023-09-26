@@ -95,3 +95,7 @@ A new feature allows to adjust development parameters with much smaller incremen
 
 # Language Support
 I only updated the English language file. There are some new entries in the 'TranslatedStrings_en.txt' file, which are not translated to the other languages. I am sorry, but I will not do this (I only could do German though). But if anyone wants to help, you are welcome.
+
+# On Screen Notifications
+1. The notifications are now localized.
+1. Notifications are shown for all actions, not only changes to develop parameters (e.g. resetting Exposure will show 'Reset Exposure' on screen). Addresses [this enhancement](https://github.com/rsjaffe/MIDI2LR/issues/475).
