@@ -131,7 +131,7 @@ The following options can be found in **File > Plug-in Extras > General options 
 * Enable Fine-tuning: enable or disable the function (default is disabled)
 * Movement Divisor: The movement is divided by this factor, e.g. when set to 5 you have to move 5 times the way to have the same effect
 * Auto-activate Sensitivity: This controls the sensitivity when detecting small movements and automatically activating fine-tuning. The smaller the value the less likely it is activated. Set to 0 to disable auto-activation (although any value below 2 will in fact prevent auto-activation).
-* Deactivation timeout: When the control is not moved for that amount of time (in seconds) the fine-tuning is deactivated. This is true when activated manually or by auto-activation. Set to 0 to disable the timeout (then you always have to deactivate manually).
+* Deactivation timeout: When the control is not moved for that amount of time (in seconds) the fine-tuning is deactivated. This is true when activated manually or by auto-activation. Set to 0 to disable the timeout (then you can manually deactivate it or just use a different function or change a different parameter).
 
 ## Commands
 The following commands are found in **Develop**:
