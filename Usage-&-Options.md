@@ -113,7 +113,12 @@ The new commands are in **Tone Curve** submenu:
 
 # Cropping
 Cropping commands now honor the photo orientation, i.e. CropBottom always crops the bottom side of the photo, no matter its orientation.
-Cropping the sides (left, right, top, bottom) supports fine-tuning, the other functions (corners, movement, all) not (for now).
+
+The controls (especially sliders) should feel more intuitive now, as left and bottom is min (slider down), while top and right are max (slider up). Therefore cropping an image for example vertically is moving the bottom slider up and the top slider down. This also allows to move the image vertically by moving both sliders at the same time (same for horizontal).
+
+CropAll now works like this: The current **aspect ratio** and the **center of the crop area** will be kept as is, i.e. the crop area will expand from the current center until a side hits a border of the photo. Then it will not expand anymore, keeping aspect ratio.
+
+Cropping also supports fine-tuning, where here fine-tuning is not deactivated as long as using cropping controls. Therefore you can fine-tune all sides without having to reactivate fine-tuning every time.
 
 # Fine-tune Adjustments
 _A MIDI slider has only 128 different values. If you want to set the exposure between -4 and 4 this results in increments of 0.06. Similar with e.g. Clarity from -100 to 100, which gives steps of 1.56 (so it is not possible to assign every possible value).<br />
