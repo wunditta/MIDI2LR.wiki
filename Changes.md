@@ -100,7 +100,7 @@ I only updated the English language file. There are some new entries in the 'Tra
 
 # On Screen Notifications
 1. The notifications are now localized.
-1. To show notifications are for all actions (not only changes to develop parameters (e.g. resetting Exposure will show 'Reset Exposure' on screen)) needs more work and may be added in the future. If done it addresses [this enhancement](https://github.com/rsjaffe/MIDI2LR/issues/475).
+1. Showing notifications for all actions (not only changes to develop parameters (e.g. resetting Exposure will show 'Reset Exposure' on screen)) needs more work and may be added in the future. If done it addresses [this enhancement](https://github.com/rsjaffe/MIDI2LR/issues/475).
 
 # ActionSeries
 There are two small changes:
@@ -108,4 +108,10 @@ There are two small changes:
 * The first "command" can now be a title for the action series. A # hash has to be written in front. For example here "#Test Preset_1 Preset_2" the title would be 'Test' and would be ignored when running the action series. It is used for the next change below.
 
 # Concrete Command Titles
-For several functions, e.g. keyboard shortcuts, develop presets, develop preset groups, action series's, filters, etc the configured values are shown when assigning the function to a control. For example in the application command popup instead of 'Keyboard shortcut : Key 1' it now says 'Keyboard shortcut : Key 1 (Ctrl+Shift+A)', or instead of 'Command sequence : Command sequence 2' it would say 'Command sequence : Command sequence 2 (Test)' (as for the example above), and so on. This should make it easier to assign functions to controls.
+For several functions, e.g. keyboard shortcuts, develop presets, develop preset groups, action series's, filters, etc the configured values are shown when assigning the function to a control.
+
+For example in the application command popup instead of
+* 'Keyboard shortcut : Key 1' it now could say 'Keyboard shortcut : Key 1 (Ctrl+Shift+A)', or instead of
+* 'Command sequence : Command sequence 2' it could say 'Command sequence : Command sequence 2 (Test)' (as for the example above), and so on.
+
+This should make it easier to assign functions to controls.
