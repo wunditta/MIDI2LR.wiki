@@ -115,3 +115,6 @@ For example in the application command popup instead of
 * 'Command sequence : Command sequence 2' it could say 'Command sequence : Command sequence 2 (Test)' (as for the example above), and so on.
 
 This should make it easier to assign functions to controls.
+
+# Snapshots
+New function (Develop > Create Snapshot) added.
