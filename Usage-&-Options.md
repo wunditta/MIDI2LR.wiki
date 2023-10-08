@@ -6,20 +6,33 @@ This page explains the new or changed options. For the basic explanation see [rs
 
 The tabs of the dialog changed, as the limits and other general options have their own tab 'Other' now. There are additional tabs as well, which are explained below. As well as the new options here.
 
-# Next/Previous Develop Preset
-When applying a next/previous preset an already applied preset will be undone before. This is to prevent stacking the effects of multiple presets.
+# Next/Previous/Cycle Develop Preset
+Until now develop presets stacked if multiple were applied with next/previous. This in most cases is unwanted and was changed:
+When applying a next/previous preset an already applied preset will be undone before.
 
-When the active photo is changed or any other setting is changed, the previously applied preset is not undone (as for this the Undo command is used and therefore it would undo the other setting applied in the meantime). However, this is not bullet proof regarding changes done directly in Lr. If you change develop settings then this should work. But it is not thoroughly tested for everything, so use with caution.
+When the active photo is changed or any other setting is changed, the previously applied preset is not undone (see note below).
 
-When cycling through a group of preset they do not wrap around. If you advance to the next preset after the last (or before the first) the last preset is actually undone (and no other applied). An on-screen message will tell you that. When you then continue cycling the last preset is restored and you can continue, e.g. cycling back. The purpose of this is to be able to decide if you want to apply a preset and which one, and all of that with just one control (most suitable a dial knob).
+When cycling through presets they do not wrap around. If you advance to the next preset after the last (or before the first) the last preset is actually undone (and no other applied). An on-screen message will tell you that. When you then continue cycling the last preset is restored and you can continue, e.g. cycling back. The purpose of this is to be able to decide if you want to apply a preset after having seen all, and all of that with the same control (most suitable a dial knob).
 
-# Develop Preset Groups
+Cycling through the presets would normally cause motorized sliders to constantly jump up and down. To prevent this, there is a timeout (default 2 seconds). When cycling, no controls are updated within that period. If you wait longer then the sliders will move to their correct positions. This has not other consequences. You can continue cycling normally (the timeout starts with every new preset). The time is configurable (see below).
+
+There are two special features, you might want to remember:
+* When cycling through presets and then changing to another photo you will start with preset 1 as described above. But only if you use "Next Preset". If you use "Previous Preset" then the same preset as for the last photo will be applied and you start cycling from there.
+* When you create a Virtual Copy while cycling, the cycling does not start over, but continues as it would be the same photo. The purpose is to easily create different virtual copies with different develop presets. Whenever you like a preset, but still want to look for alternatives, just create a virtual copy and continue.
+
+Note: Unfortunately this needs a word of warning. Lr does not provide functions to access the history or undo list (not even read out). Therefore the previous preset has to be removed with the Undo function. But this is not bullet-proof. If you do something directly in Lr (except for develop settings), say like turning the image, while cycling the presets, this will cause issues, as not the last preset is undone, but your last action (turning). In addition, sometimes Lr gets confused when cycling through many presets and thinks a development setting was changed. To prevent this, the timeout mentioned above also blocks development changes from Lr.
+
+## Configuration
+There are two new options in General options > Others > Cycle Presets:
+* **Confirm application of last cycled preset (default: off)**: If enabled, you need to confirm the currently previewed preset with the function 'Confirm last cycled preset' (in group 'Develop Presets'). If you do not confirm, the preset will be removed, if you perform another action or change the photo.
+* **Time to block development settings (and MIDI update)**: The timeout mentioned above.
+
+# Cycle Develop Preset Groups
 This is a new function for cycling develop presets. Especially if you organize your presets by theme or similarity into groups and want to preview the presets of one group only. This would require assigning a big number of presets manually to the list of presets with the [https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Develop-Presets-Dialog original function].
 
 With this function, you do not specify the presets you want to cycle, but the groups (i.e. folders) where you have organized your presets in. You can define up to 16 groups. In addition you can combine multiple groups to a multi group, e.g. you want to combine all groups together containing B/W presets. You can have up to 6 of those multi groups.
 
-You can mix presets from different groups and for each group the last applied preset is remembered. For example: You have set group 1 with BW presets, group 2 with portrait presets. When you cycle through group 1, e.g. until preset #4, and then you start cycling through group 2, you will start there with the first preset. When you then continue cycling through group 1, you will continue with preset #5 of that group.<br />
-This is reset if you change the active photo.
+You can mix presets from different groups and for each group the last applied preset is remembered. For example: You have set group 1 with BW presets, group 2 with portrait presets. When you cycle through group 1, e.g. until preset #4, and then you start cycling through group 2, you will start there with the first preset. When you then continue cycling through group 1, you will continue with preset #5 of that group.
 
 The basic behavior is the same as with the standard function described in the section above.
 
@@ -48,8 +61,10 @@ In addition there are commands to cycle all presets:
 * All presets Previous preset
 * Cycle All Develop Presets
 
-# Create Virtual from Master
-Under Develop submenu there is a new command **Create Virtual from Master**. This creates a virtual copy of the current photo. If the current photo is a virtual copy then the new copy is generated from the master photo.
+# Create Virtual from Master & Stack Top
+Under Develop submenu there are new commands:
+* **Create Virtual from Master**: Creates a virtual copy of the master photo of the current photo (if current is master, it behaves as the standard Lr function). Use-case: quickly generate different versions of a photo with different develop presets or settings. Also see special feature for cycling presets.
+* **Create Virtual Copy from 1st of Stack**: Creates a virtual copy from the top (first) photo of a stack. Use-case is to create several different versions of a photo, but leaving master photo untouched. For example, you make some basic edits (e.g. cropping) to a virtual copy, put this to the top of the stack, and then create some virtual copies from that with different develop presets or settings.
 
 # Library Filters
 Applying the same library filter again will deactivate filtering.
