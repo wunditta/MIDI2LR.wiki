@@ -173,3 +173,6 @@ When auto-activation is enabled, fine-tuning will be activated when you move the
 In this case the slider will not move to the center, of course. You can just continue to move it with a much finer granularity. While this feels very naturally, it has an inevitable drawback though. When activated near an end-position there is not much room left for moving the slider in that direction. So sometimes you may not be able to reach your desired value. According to my experience this is not really an issue, but in case it troubles you use the manual mode.
 
 Everything else applies as for manual mode, i.e. you can deactivate by timeout or button, and be aware that a motorized slider will also jump to the correct position. So, again, it is strongly recommended, when you are happy with the result, lift your finger and wait until the slider has moved!
+
+# Special Keys
+The special keys defined in KeyShortcuts.lua depend on the faulty shortcut implementation of Lr, i.e. in a mixed setup (e.g. EN Lr with German keyboard) some do not work.
