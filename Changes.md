@@ -120,6 +120,6 @@ This should make it easier to assign functions to controls.
 New function (Develop > Create Snapshot) added.
 
 # Special Keys
-In General options > Keyboard Shortcuts it is now possible to override those special keys.
+The special keys defined in KeyShortcuts.lua depend on the faulty shortcut implementation of Lr, i.e. in a mixed setup (e.g. EN Lr with German keyboard) some do not work. In General options > Keyboard Shortcuts it is now possible to override those special keys.
 
-[Manual]()
+[Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#special-keys)
