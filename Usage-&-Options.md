@@ -174,5 +174,7 @@ In this case the slider will not move to the center, of course. You can just con
 
 Everything else applies as for manual mode, i.e. you can deactivate by timeout or button, and be aware that a motorized slider will also jump to the correct position. So, again, it is strongly recommended, when you are happy with the result, lift your finger and wait until the slider has moved!
 
-# Special Keys
-The special keys defined in KeyShortcuts.lua depend on the faulty shortcut implementation of Lr, i.e. in a mixed setup (e.g. EN Lr with German keyboard) some do not work.
+# Special Keys (NEW)
+_Some functions of the plugin use keyboard shortcuts. For this the standard Lr shortcuts are used, which in principle are localized. However, Lr does not cover cases of mixed setups, e.g. English Lr with a German keyboard. In such cases some of the shortcuts simply do not work._
+
+In General Options > Keyboard Shortcuts > Special Keys there is the option to override those special shortcuts. However, please note that this is an advanced feature. You have to input the shortcut as a combination of a number, which represents the modifier keys (Shift, Alt, etc) and the key (lower case), separated by a space. More info in the option dialog. Only change this, if really necessary.
