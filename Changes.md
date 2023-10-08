@@ -118,3 +118,8 @@ This should make it easier to assign functions to controls.
 
 # Snapshots
 New function (Develop > Create Snapshot) added.
+
+# Special Keys
+In General options > Keyboard Shortcuts it is now possible to override those special keys.
+
+[Manual]()
