@@ -22,7 +22,7 @@ _If I am mistaken it does not make sense to configure a profile for module "Deve
 
 When there is a profile configured for develop, but not for loupe, the profile is copied to loupe tool when starting up Lr.
 
-# Create Virtual from Master (NEW)
+# Create Virtual from Master & Stack Top(NEW)
 [Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#create-virtual-from-master)
 
 # Prev/Next Photo and Add to Selection Right
