@@ -27,10 +27,12 @@ When there is a profile configured for develop, but not for loupe, the profile i
 
 # Prev/Next Photo and Add to Selection Right
 The native Lr next/prev photo commands and the extend selection left/right commands have a flaw, if **no** photo is selected:
-* the next/right commands select/add the last photo
-* the previous/left commands select/add the first photo
+* the next/add right commands select/add the last photo
+* the previous/add left commands select/add the first photo
 
-This is corrected by custom functions, i.e. next/right select first, previous/left select last.
+This is corrected by custom functions, i.e. next/add right select first, previous/add left select last.
+
+In addition there is a new selection function: **Add or Remove Right**: Turning the knob cw adds to selection on right end, ccw removes a photo from selection on the right end.
 
 # Library Filters
 Applying the same library filter again will deactivate filtering.
