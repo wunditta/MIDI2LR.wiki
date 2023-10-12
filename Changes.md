@@ -92,6 +92,9 @@ That was a beast and took me several days, but finally it works. Crop now honors
 
 Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#cropping)
 
+# Crop Area Rotate (NEW)
+A new function 'QuickDevCropAspectTurn90' was added to rotate the crop area by 90 degrees. Either it is me, or this is in fact a pain in the b... to do this manually in Lr.
+
 # Fine-tune Adjustments (NEW)
 A new feature allows to adjust development parameters with much smaller increments. The function can be activated automatically or with a button.
 
