@@ -186,3 +186,4 @@ With the function Photos > Select all photos of Selection list, the previously m
 
 This allows to select individual photos for e.g. Survey comparison.
 
+Special feature: To quickly check the photos on the Selection list, press the 'Select all photos on the Selection list', as you would do normally. Then within 2 seconds press it again and the previous selection is restored. You can now continue to add/remove photos to the Selection list. (After the 2 seconds the function resets, i.e. the list is empty and you start over.)
