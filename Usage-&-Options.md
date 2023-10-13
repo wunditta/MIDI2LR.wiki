@@ -182,8 +182,6 @@ In General Options > Keyboard Shortcuts > Special Keys there is the option to ov
 # Select Individual Photos (NEW)
 When browsing the photos you can mark/remember the active photo to be added to a selection list with the function Photos > Add/Remove to Selection list. This works as a toggle, so a already marked photo will be unmarked.
 
-There is an option (disabled by default) to mark the selected photos with the purple color label. If the photo had a color label it will be stored and re-assigned later. The configuration option can be found in General options > Others > Mark photos of Selection list (purple).
-
 With the function Photos > Select all photos of Selection list, the previously marked photos are selected.
 
 This allows to select individual photos for e.g. Survey comparison.
