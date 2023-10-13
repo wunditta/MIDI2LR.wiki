@@ -180,8 +180,9 @@ _Some functions of the plugin use keyboard shortcuts. For this the standard Lr s
 In General Options > Keyboard Shortcuts > Special Keys there is the option to override those special shortcuts. However, please note that this is an advanced feature. You have to input the shortcut as a combination of a number, which represents the modifier keys (Shift, Alt, etc) and the key (lower case), separated by a space. More info in the option dialog. Only change this, if really necessary.
 
 # Select Individual Photos (NEW)
-When browsing the photos you can mark/remember the active photo to be added to a selection list with the function Photos > Add/Remove to Selection list. The selected photos are marked with the purple color label. If the photo had a color label it will be stored and re-assigned later. The purple color label can be turned off in General options > Others > Mark photos of Selection list (purple). By default it is disabled.
-This works as a toggle, so a already marked photo will be unmarked.
+When browsing the photos you can mark/remember the active photo to be added to a selection list with the function Photos > Add/Remove to Selection list. This works as a toggle, so a already marked photo will be unmarked.
+
+There is an option (disabled by default) to mark the selected photos with the purple color label. If the photo had a color label it will be stored and re-assigned later. The configuration option can be found in General options > Others > Mark photos of Selection list (purple).
 
 With the function Photos > Select all photos of Selection list, the previously marked photos are selected.
 
