@@ -132,3 +132,4 @@ The special keys defined in KeyShortcuts.lua depend on the faulty shortcut imple
 # Select Individual Photos (NEW)
 Two functions, one to remember active photo, second to select all remembered photos.
 
+[Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#select-individual-photos-new)
