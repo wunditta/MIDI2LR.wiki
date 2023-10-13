@@ -128,3 +128,7 @@ New function (Develop > Create Snapshot) added.
 The special keys defined in KeyShortcuts.lua depend on the faulty shortcut implementation of Lr, i.e. in a mixed setup (e.g. EN Lr with German keyboard) some do not work. In General options > Keyboard Shortcuts it is now possible to override those special keys.
 
 [Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#special-keys)
+
+# Select Individual Photos (NEW)
+Two functions, one to remember active photo, second to select all remembered photos.
+
