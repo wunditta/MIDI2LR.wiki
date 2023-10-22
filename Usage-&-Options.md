@@ -69,13 +69,6 @@ Under Develop submenu there are new commands:
 # Library Filters
 Applying the same library filter again will deactivate filtering.
 
-# Remember Last Selected Photo(s)
-The last selected photo(s) in each source (folder, collection, ...) is remembered and restored after coming back to this source.
-
-There is an option in File > Plug-in Extras > General Options > Other: **Remember Selection for each folder** to enable or disable this (default is enabled).
-
-Currently this is not saved and restored after restart of Lr.
-
 # Set Rating, Color Label & Flag
 There are new commands in **Flagging > Set Color Label** and **Set Flag** (in addition to old command **Rating > Set Rating**). All are intended for usage with (motorized) sliders. The behavior is like this:
 * Rating: When moving the slider up/down the rating is increased/decreased (from 0 to 5 stars).
