@@ -43,11 +43,6 @@ Added the newer function to Tone Curve > Refine Saturation.
 # Masking (NEW)
 Added the newer functions for background, object, people (note: people seems not to be implemented correctly as it does nothing; it is there in case this is fixed in the future).
 
-# Remember Last Selected Photo(s) (NEW)
-The last selected photo(s) in each source (folder, collection, ...) is remembered and restored after coming back to this source.
-
-[Manual](https://github.com/wunditta/MIDI2LR/wiki/Usage-&-Options#remember-last-selected-photos)
-
 # Error when profile assigned to masking (BUG)
 The [Error when profile assigned to masking](https://github.com/rsjaffe/MIDI2LR/issues/666) is fixed.
 
